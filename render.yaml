@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: rorng-khmer
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATA_DIR
+        value: /data/db
+      - key: UPLOAD_ROOT
+        value: /data/uploads
+    disk:
+      name: rorng-data
+      mountPath: /data
+      sizeGB: 10

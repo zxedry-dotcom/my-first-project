@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Admin — រឿងខ្មែរ</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#2f1d16">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;600;700&family=Moulpali&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="admin-body">
+
+  <div id="loginView" class="login-wrap">
+    <form class="login-card" id="loginForm">
+      <div class="brand"><img src="/icons/icon.svg" alt="logo"><span class="brand-name">រឿងខ្មែរ Admin</span></div>
+      <div class="field"><label>ឈ្មោះអ្នកគ្រប់គ្រង</label><input type="text" id="loginUser" autocomplete="username" placeholder="admin" required></div>
+      <div class="field"><label>ពាក្យសម្ងាត់</label><input type="password" id="loginPass" autocomplete="current-password" placeholder="••••••••" required></div>
+      <div id="loginError" style="color:var(--danger);font-size:13.5px;min-height:20px"></div>
+      <button class="btn" type="submit" style="width:100%">ចូលកាន់ផ្ទាំងគ្រប់គ្រង</button>
+      <p class="hint" style="margin-top:14px;color:var(--muted);font-size:12.5px">លេខដើម៖ <b>admin</b> / <b>admin123</b> — សូមផ្លាស់ប្តូរភ្លាមបន្ទាប់ពីចូលបាន។</p>
+    </form>
+  </div>
+
+  <div id="appView" class="admin-shell" style="display:none">
+    <aside class="admin-side">
+      <div class="brand"><img src="/icons/icon.svg" alt="logo"><span class="brand-name">រឿងខ្មែរ</span></div>
+      <a class="side-link" data-view="dash" href="#/dash">ផ្ទាំងគ្រប់គ្រង</a>
+      <a class="side-link" data-view="stories" href="#/stories">រឿង + ភាគ</a>
+      <a class="side-link" data-view="orders" href="#/orders">លំដាប់ទិញ</a>
+      <a class="side-link" data-view="users" href="#/users">អតិថិជន</a>
+      <a class="side-link" data-view="settings" href="#/settings">ការកំណត់ហាង</a>
+      <a class="side-link" data-view="password" href="#/password">ផ្លាស់ពាក្យ Admin</a>
+      <a class="side-link" href="/" target="_blank" rel="noopener">មើលហាង ↗</a>
+      <a class="side-link" href="#" id="logoutLink">ចេញពីគណនី</a>
+    </aside>
+    <main class="admin-main" id="adminMain"></main>
+  </div>
+
+  <div class="toast"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

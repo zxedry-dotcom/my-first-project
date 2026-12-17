@@ -1,0 +1,19 @@
+{
+  "name": "រឿងខ្មែរ — រឿង AI និងរឿងយាយខ្មែរ",
+  "short_name": "រឿងខ្មែរ",
+  "description": "ហាងលក់វីដេអូរឿងខ្មែរជាភាគ — រឿង AI និងរឿងយាយខ្មែរប្រពៃណី",
+  "lang": "km",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff6ec",
+  "theme_color": "#8c2f39",
+  "categories": ["entertainment", "books", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

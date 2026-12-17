@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>រឿងខ្មែរ — រឿង AI និងរឿងយាយខ្មែរ</title>
+  <meta name="description" content="ហាងលក់វីដេអូរឿងខ្មែរជាភាគៗ — រឿង AI និងរឿងយាយខ្មែរប្រពៃណី">
+  <meta name="theme-color" content="#8c2f39">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;600;700&family=Moulpali&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="topnav">
+    <div class="row">
+      <a class="brand" href="#/">
+        <img src="/icons/icon.svg" alt="logo">
+        <span class="brand-name" id="brandName">រឿងខ្មែរ</span>
+      </a>
+      <div class="spacer"></div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#/" data-nav="home">ទំព័រដើម</a>
+        <a href="#/?cat=ai" data-nav="ai">រឿង AI</a>
+        <a href="#/?cat=yeay" data-nav="yeay">រឿងយាយខ្មែរ</a>
+      </nav>
+      <div id="userBox" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"></div>
+    </div>
+  </nav>
+
+  <main id="app"></main>
+
+  <footer class="site">
+    <div class="inner">
+      <div class="col">
+        <h4 id="footBrand">រឿងខ្មែរ</h4>
+        <p id="footTagline">រឿង AI និងរឿងយាយខ្មែរ និទានជាវីដេអូ</p>
+      </div>
+      <div class="col">
+        <strong>ទំនាក់ទំនង</strong>
+        <div id="contactLines" style="margin-top:6px"></div>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> រឿងខ្មែរ — រក្សាសិទ្ធិគ្រប់យ៉ាង</div>
+  </footer>
+
+  <div class="modal-mask" id="buyModal" role="dialog" aria-modal="true">
+    <div class="modal" id="buyModalBody"></div>
+  </div>
+  <div class="toast"></div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/store.js"></script>
+</body>
+</html>

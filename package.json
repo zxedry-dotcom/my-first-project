@@ -1,0 +1,18 @@
+{
+  "name": "rorng-khmer-app",
+  "version": "1.0.0",
+  "description": "វេបសាយ + PWA លក់វីដេអូរឿងខ្មែរ (រឿង AI និងរឿងយាយខ្មែរ) មាន Admin Panel សម្រាប់ផ្ទុកវីដេអូ និងកំណត់តម្លៃខ្លួនឯង",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ffmpeg-static": "^5.3.0",
+    "multer": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
